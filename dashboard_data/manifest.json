@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0",
+  "refresh_run_at": "2026-12-10T20:22:03Z",
+  "metrics": [
+    {
+      "metric": "nonfarm_employment",
+      "latest_month": "2026-10",
+      "n_cbsas": 387,
+      "us_latest_month": "2026-11"
+    },
+    {
+      "metric": "permits_1unit",
+      "latest_month": "2026-10",
+      "n_cbsas": 42,
+      "us_latest_month": "2026-10"
+    },
+    {
+      "metric": "permits_total",
+      "latest_month": "2026-10",
+      "n_cbsas": 42,
+      "us_latest_month": "2026-10"
+    },
+    {
+      "metric": "realtor_active_listings",
+      "latest_month": "2026-11",
+      "n_cbsas": 925,
+      "us_latest_month": "2026-11"
+    },
+    {
+      "metric": "realtor_days_on_market",
+      "latest_month": "2026-11",
+      "n_cbsas": 925,
+      "us_latest_month": "2026-11"
+    },
+    {
+      "metric": "realtor_list_price",
+      "latest_month": "2026-11",
+      "n_cbsas": 925,
+      "us_latest_month": "2026-11"
+    },
+    {
+      "metric": "realtor_new_listings",
+      "latest_month": "2026-11",
+      "n_cbsas": 925,
+      "us_latest_month": "2026-11"
+    },
+    {
+      "metric": "unemployment_rate",
+      "latest_month": "2026-10",
+      "n_cbsas": 381,
+      "us_latest_month": "2026-11"
+    },
+    {
+      "metric": "zhvi",
+      "latest_month": "2026-10",
+      "n_cbsas": 844,
+      "us_latest_month": "2026-10"
+    },
+    {
+      "metric": "zillow_for_sale_inventory",
+      "latest_month": "2026-10",
+      "n_cbsas": 865,
+      "us_latest_month": "2026-10"
+    },
+    {
+      "metric": "zillow_sales_count",
+      "latest_month": "2026-10",
+      "n_cbsas": 291,
+      "us_latest_month": "2026-10"
+    },
+    {
+      "metric": "zillow_sales_per_listing",
+      "latest_month": "2026-10",
+      "n_cbsas": 291,
+      "us_latest_month": "2026-10"
+    },
+    {
+      "metric": "zillow_transaction_value",
+      "latest_month": "2026-09",
+      "n_cbsas": 740,
+      "us_latest_month": "2026-09"
+    },
+    {
+      "metric": "zori",
+      "latest_month": "2026-10",
+      "n_cbsas": 721,
+      "us_latest_month": "2026-10"
+    }
+  ],
+  "national": {},
+  "cpi": {},
+  "acs": {
+    "vintage": "2019-2023",
+    "n_cbsas": 935
+  },
+  "tier2_status": [
+    {
+      "source": "zhvi",
+      "status": "green",
+      "message": "OK",
+      "n_rows": 229727,
+      "n_cbsas": 865,
+      "fetched_from": "url",
+      "release_date": "2026-11-16",
+      "latest_month": "2026-10"
+    },
+    {
+      "source": "zori",
+      "status": "green",
+      "message": "OK",
+      "n_rows": 54121,
+      "n_cbsas": 738,
+      "fetched_from": "url",
+      "release_date": "2026-11-16",
+      "latest_month": "2026-10"
+    },
+    {
+      "source": "sales_count",
+      "status": "green",
+      "message": "OK",
+      "n_rows": 66688,
+      "n_cbsas": 298,
+      "fetched_from": "url",
+      "release_date": "2026-11-16",
+      "latest_month": "2026-10"
+    },
+    {
+      "source": "for_sale_inventory",
+      "status": "green",
+      "message": "OK",
+      "n_rows": 93059,
+      "n_cbsas": 885,
+      "fetched_from": "url",
+      "release_date": "2026-11-16",
+      "latest_month": "2026-10"
+    },
+    {
+      "source": "transaction_value",
+      "status": "green",
+      "message": "OK",
+      "n_rows": 129464,
+      "n_cbsas": 757,
+      "fetched_from": "url",
+      "release_date": "2026-11-16",
+      "latest_month": "2026-09"
+    }
+  ],
+  "sources": {
+    "fred": {
+      "pulled_at": "2026-12-10T14:17:48-0600",
+      "from_cache": false,
+      "n_series_catalog": 987,
+      "n_series_returned": 987,
+      "seasonal_adjustment": {
+        "nonfarm_employment NSA": 6,
+        "nonfarm_employment SA": 381,
+        "permits_1unit SA": 109,
+        "permits_total SA": 110,
+        "unemployment_rate NSA": 56,
+        "unemployment_rate SA": 2,
+        "unemployment_rate SSA": 323
+      }
+    },
+    "realtor": [
+      {
+        "source": "national",
+        "action": "up-to-date",
+        "status": "green",
+        "message": "OK",
+        "month_max": null
+      },
+      {
+        "source": "metro",
+        "action": "up-to-date",
+        "status": "green",
+        "message": "OK",
+        "month_max": null
+      },
+      {
+        "source": "zip",
+        "action": "up-to-date",
+        "status": "green",
+        "message": "OK",
+        "month_max": null
+      }
+    ],
+    "zip": {
+      "built_at": "2026-12-10T13:56:20Z",
+      "realtor": {
+        "month": "2026-11",
+        "file_mtime": "2026-12-09",
+        "floors": [
+          {
+            "slug": "realtor_list_price",
+            "view": "level",
+            "min_active": 5,
+            "min_new": 0
+          },
+          {
+            "slug": "realtor_list_price",
+            "view": "base",
+            "min_active": 10,
+            "min_new": 0
+          },
+          {
+            "slug": "realtor_days_on_market",
+            "view": "level",
+            "min_active": 20,
+            "min_new": 5
+          },
+          {
+            "slug": "realtor_days_on_market",
+            "view": "base",
+            "min_active": 30,
+            "min_new": 10
+          },
+          {
+            "slug": "realtor_active_listings",
+            "view": "base",
+            "min_active": 5,
+            "min_new": 0
+          },
+          {
+            "slug": "realtor_new_listings",
+            "view": "base",
+            "min_active": 0,
+            "min_new": 12
+          }
+        ],
+        "caution": {
+          "rule": "flagged in >= 2 of the 3 months; list price and days on market only",
+          "held": false,
+          "share_now": 0.469,
+          "share_trailing_12m": 0.488
+        }
+      },
+      "hud_crosswalk": {
+        "file": "raw_data/ZIP-CBSA_062026.xlsx",
+        "file_mtime": "2026-12-10"
+      },
+      "zhvi": {
+        "month": "2026-10",
+        "release_date": "2026-11-16"
+      },
+      "zori": {
+        "month": "2026-10",
+        "release_date": "2026-11-16"
+      }
+    }
+  },
+  "cbsa_tiers": {
+    "threshold": {
+      "min_core_metrics": 4,
+      "recency_months": 6,
+      "core_metrics": ["permits_1unit", "permits_total", "unemployment_rate", "nonfarm_employment", "zhvi", "zori", "realtor_list_price", "realtor_active_listings", "realtor_new_listings", "realtor_days_on_market", "zillow_sales_count", "zillow_for_sale_inventory"]
+    },
+    "n_full": 925,
+    "n_partial": 10
+  }
+}

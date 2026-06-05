@@ -1,0 +1,45 @@
+<!-- =====================================================================
+     Inman Market View — Local Housing Dashboard
+     WordPress paste-in snippet (use a "Custom HTML" block, not the visual editor).
+     Live tool: https://dhouston890.github.io/inman-market-view/housing-dashboard/
+     The ?embed flag makes the tool report its rendered height via postMessage;
+     the listener below resizes the iframe so there is never an inner scrollbar.
+     - The tool fits whatever column holds it (Phase 3, 2026-12-10): side by side
+       at 860px and wider, one panel at a time (Map, Rankings, Trends) in an
+       article column or on a phone. Typical heights: about 910px in a 1,200px
+       column, 825px at 960px, 765px in a 740px article column, 810px on a phone
+       (Trends runs about 80px taller on a phone so the chart stays readable).
+     - The fallback height (850px) is used until the tool's first report.
+     - allowfullscreen lets the tool's full-screen button work inside the page
+       (the button hides itself where full screen isn't allowed).
+     - The listener only accepts messages from THIS iframe, so two Inman embeds on
+       one page can't resize each other.
+     - Deep links work here too: add &metric=…&period=…&cbsa=…&view=… to the src.
+       Examples:
+         ?embed&metric=zhvi&period=yoy_change&cbsa=19740            Denver home values, YoY
+         ?embed&metric=zori&period=yoy_change&compare=19740,12420&view=trends
+                                                                     Rents over time, Denver vs Austin
+     ===================================================================== -->
+<div style="max-width:1200px;margin:0 auto;">
+  <iframe
+    id="inman-housing-dashboard"
+    src="https://dhouston890.github.io/inman-market-view/housing-dashboard/?embed"
+    title="Local Housing Dashboard — Inman Market View"
+    style="width:100%;border:0;height:850px;display:block;"
+    loading="lazy"
+    allow="fullscreen"
+    allowfullscreen
+    scrolling="no"></iframe>
+</div>
+<script>
+(function(){
+  var frame = document.getElementById('inman-housing-dashboard');
+  window.addEventListener('message', function(e){
+    var d = e.data;
+    if (!frame || e.source !== frame.contentWindow) return;
+    if (d && d.type === 'inman-embed-height' && d.height){
+      frame.style.height = d.height + 'px';
+    }
+  });
+})();
+</script>

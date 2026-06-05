@@ -1,0 +1,63 @@
+{
+  "built_at": "2026-12-10T13:56:20Z",
+  "realtor": {
+    "month": "2026-11",
+    "file_mtime": "2026-12-09",
+    "floors": [
+      {
+        "slug": "realtor_list_price",
+        "view": "level",
+        "min_active": 5,
+        "min_new": 0
+      },
+      {
+        "slug": "realtor_list_price",
+        "view": "base",
+        "min_active": 10,
+        "min_new": 0
+      },
+      {
+        "slug": "realtor_days_on_market",
+        "view": "level",
+        "min_active": 20,
+        "min_new": 5
+      },
+      {
+        "slug": "realtor_days_on_market",
+        "view": "base",
+        "min_active": 30,
+        "min_new": 10
+      },
+      {
+        "slug": "realtor_active_listings",
+        "view": "base",
+        "min_active": 5,
+        "min_new": 0
+      },
+      {
+        "slug": "realtor_new_listings",
+        "view": "base",
+        "min_active": 0,
+        "min_new": 12
+      }
+    ],
+    "caution": {
+      "rule": "flagged in >= 2 of the 3 months; list price and days on market only",
+      "held": false,
+      "share_now": 0.469,
+      "share_trailing_12m": 0.488
+    }
+  },
+  "hud_crosswalk": {
+    "file": "raw_data/ZIP-CBSA_062026.xlsx",
+    "file_mtime": "2026-12-10"
+  },
+  "zhvi": {
+    "month": "2026-10",
+    "release_date": "2026-11-16"
+  },
+  "zori": {
+    "month": "2026-10",
+    "release_date": "2026-11-16"
+  }
+}
